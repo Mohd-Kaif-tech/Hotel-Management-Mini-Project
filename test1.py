@@ -6,7 +6,7 @@ import itertools
 con=db.connect(
         host="localhost",
         user="root",
-        password="Lenovo@65",
+        password=",
         database="Hotel_Management"
 )
 print("*** RESTAURANT MENU! ***")
